@@ -54,12 +54,6 @@
     "source": "BioSpace"
   },
   {
-    "title": "Updated: Roche buys Regor’s CDK inhibitors for $850M upfront amid push to develop 20 ‘transformative’ medicines - Endpoints News",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDVpU0p2azV6ZzYzQjROd0NVNjUzM25yaHFRTThYOUozMm1KWERQOUs1YUNkU01Iem9FeUVaYWhnaURmS3Ntc2htWC1oWEZCWVI4eWlxYmM1SUdtMDJURlhNVWpVOWNUcFB3SFU3RG0xWnRRRW8ycERkVjMxVzctQkxucENHVHVQSHhjZmE2bjVVY0RXaEZ0b2xzdFlMbm5Vd1VPSUV5a2xNd3B4cHRuUGJxeXhGZkxlM3ZMS1Q0VQ?oc=5",
-    "pubDate": "2024-09-30T07:00:00+00:00",
-    "source": "Endpoints News"
-  },
-  {
     "title": "Athanasios Litsios and Lucie Wolf receive Donnelly Centre’s Research Excellence Awards - University of Toronto",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlJHd1gtLUJoRFZkQXVXZU45M0F2Z3hfX1pTS0tXSVp6cmtiM3Mzek9MQ3YtdndqTTMwMUJ3UWN1N0gyaFFMVUdQM0p3UmpiN2M4ekdIZEhxM0k4ZHBheVRBRV9ZRF9FLTJXYXM0REl6TjJpRjFFY3VpaTJwaVk5ZG9JMURCY1JhZVNMa0tEV0dqRDVmaUNuWmItWjM3M1JvYkJodHl6N2pjcncwTlB0UnFwWkNtMHZ3RE9uOGpn?oc=5",
     "pubDate": "2024-09-11T07:00:00+00:00",
@@ -102,16 +96,22 @@
     "source": "Ophthalmology Times"
   },
   {
-    "title": "Looking to expand its pipeline, Merck to buy eye-disease startup EyeBio - STAT",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sMWZlTUM3NUd0ZTRhd1BFZlZCR0ZRejVsYmtGZWRaLXJFLTYzcWJqOElWeXJuNkgxWDZ6TkNqWWdUZllqOU9IajBfa0JBMktYQ1g5X0FwMjdYRjg2WmtSSW9DRDNCdm05TUpsUGlQQi1uX3dmQ2xKSWlR?oc=5",
+    "title": "Merck adds ophthalmology assets with $1.3bn EyeBio buy - BioProcess International",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGhodWJ6VWtrX1dYQnJETHVDcDRVT254VEhMYzhoQy1pZHFQTVBYcXNueGJBMEtBU2plVEp6ZXhnbGdUZHZrYjJwUnk3SGtyVVZtQmdDZXN1SllJdWFyM2N4T3oxVjNvWEtleV9DSjJMTDZuMldtcmVRdGQtTTkwVFl2Y3BFZnhDanJNWjM1NTRieHpoX2NVb2xpUks?oc=5",
     "pubDate": "2024-05-29T07:00:00+00:00",
-    "source": "STAT"
+    "source": "BioProcess International"
   },
   {
     "title": "Merck & Co. sees clear vision to new ophthalmology assets with $3B EyeBio buy - Fierce Biotech",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaURTRk52dzhNSnZtUTU2S2Exc2RPbGdtaWsyWWJveGpCd3hSTS1PN1RjNTJCOTV6VWs2UHZMS2lZWVFRLWYwdHhWLXFaWS1hSzJRdUx5Z3g0azk4UTZPVGFEN0dVelhYMHZra2Z0alRKSlNiQkJwZGtaa2JCcG5lRXFVcFRQblJhaXFETVZtbGNCM09QZHZKTWlXNWxIUlFsVDdkdHV3?oc=5",
     "pubDate": "2024-05-29T07:00:00+00:00",
     "source": "Fierce Biotech"
+  },
+  {
+    "title": "Looking to expand its pipeline, Merck to buy eye-disease startup EyeBio - STAT",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sMWZlTUM3NUd0ZTRhd1BFZlZCR0ZRejVsYmtGZWRaLXJFLTYzcWJqOElWeXJuNkgxWDZ6TkNqWWdUZllqOU9IajBfa0JBMktYQ1g5X0FwMjdYRjg2WmtSSW9DRDNCdm05TUpsUGlQQi1uX3dmQ2xKSWlR?oc=5",
+    "pubDate": "2024-05-29T07:00:00+00:00",
+    "source": "STAT"
   },
   {
     "title": "Merck returns to lucrative eye disease market in up to $3B deal for EyeBio - Endpoints News",
@@ -144,6 +144,12 @@
     "source": "Business Wire"
   },
   {
+    "title": "Researchers uncover molecular vulnerability in childhood brain cancer, identify treatment - University of Toronto",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmFPWS1PMkJSRlJ2N3ptWGdDSi1rZmlIT0RLb3dTUUp0RUUzSDM1eWVQS2dMR1VtUUUzaURQYWNhVS1yZmtnOERCZUhTRHEwZ0tEUUg1bUNBd1F5Ry0xQUszRU5jczl5dklFOGdQNUV3NFowcHRkOF9OcmRVdUEzajRvVllxcEpWQTEyMGNYN1NGVk1pT1BPUERiRWdlSTZoXzdhM055c084VUNIeUVUTU9UT0g?oc=5",
+    "pubDate": "2023-01-12T08:00:00+00:00",
+    "source": "University of Toronto"
+  },
+  {
     "title": "Researchers Uncover Molecular Vulnerability in Childhood Brain Cancer and Identify Treatment for It - University of Toronto",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbFEzOEN2SjJ5bGdMbV9Icm10My1CaloyamxYUko1Sk8ybktvLUpvOFFqXy1EOTBsUU5EUTFnRjNPRXZQc1pVSEMtUVNBaWItc0pwcS1uejNxQ3F4eW56U1Z5QjFUYzRnTW5XbW92dU92NXYybHhmcC0wSUtPczdUQWVzV3Qta0dsT2dfbmhPbTZXSnNMSU5JN1gxYXVZWHExeEt2dzV3MXd6S0tIWWg2bDRYZC1YUXZoazNWTlIyUmJuYzdpQktDZXNuYVEwdw?oc=5",
     "pubDate": "2022-12-06T08:00:00+00:00",
@@ -166,12 +172,6 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVd1ZUgyUUQ3QUJRNHRLLVA2S2FkMHFNbVJQbnRpVXNkMnk5ZFQ0ckJ4U2JrTTN5RC0tb3A5UFNrd2xMQnFmYUhKaXZDakd0cGRjLVlnRTVIOU05dlJWWGo3YnltcUREUHFIRlIxNHk0dmZCQUJpMlZPRmMzb25lUVNiaXRucVBKZnlkT0JYRThKUE1rTDE1cjM2SHVfTk9PX1NYQXpzY0daVXNEOVE?oc=5",
     "pubDate": "2022-02-07T08:00:00+00:00",
     "source": "University of Toronto"
-  },
-  {
-    "title": "University of Toronto - 'We have something really special here': Stephane Angers on his vision for U of T's Donnelly Centre - Education News Canada",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNcWpnWlZxeU9teHVMb0xfZ1VmQTBaX3h4MFp0T2ZncnEwQkJnOThUY3JQek5SUy1veVB4ejFaTEcwTmJEOWllaU96OUNGQXZZNzlMaGY3c193anprTWEzWnU0Rl8xNlV0OTZCWUR1OW92czFMNGppb0xlSFFBYmR6RjB5R240Q0pEby01X2tkVlg3VVpLR0RXMFc5ekdQR3VITTR5Z0tHdW9QWk96ZmhTcUItQXZyeHhSclBrYkFrTWdwWEhkZ0pxYzNPOGZCem1CREpqNWIxa1k4YUl2RjZaTG9zLUVpMG9uZzAzbHpVNjczQzAxb1ZJQ0t3RkMzV3YtTFFqbjE4dERpZw?oc=5",
-    "pubDate": "2021-07-09T07:00:00+00:00",
-    "source": "Education News Canada"
   },
   {
     "title": "Keith Lawson wins Donnelly Thesis Prize - University of Toronto",
@@ -201,6 +201,12 @@
     "title": "Brenda Andrews Completes Term as Director of the Donnelly Centre - University of Toronto",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVkY3ZUlaWVVWeDVwMHVwcFhScjdpTU1ncmx4UndRVTdXWjdxMHNEeHcyUEpyMWNBNVdzdmlIbXZOd1prRjBZT3IzU0JLQURhTnp6RmtLMlMzN2lGRnVDYmRkQ1BOMDkwNUozN1MyVk1UNURZMFRmYTB3UmZYSzVmbVVheW9aajVQc0VUS2d4MjNiS19ZbjVWbkg3RQ?oc=5",
     "pubDate": "2020-08-18T07:00:00+00:00",
+    "source": "University of Toronto"
+  },
+  {
+    "title": "U of T researchers develop rapid, sensitive antibody test for COVID-19 - University of Toronto",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSlJlUUhnOTBoUHVfeUtzT1lmUEtsUzhVMkQtNVl3RjZUa3FvMmpBTlNiLW93Q3FLb09DSnViZ3VVdGt1bTNIcjkzQmhRWXp5LUNiZV92Nnl5SjJTU0hCWUpwV3NxSm1LVkdLeWRaOThsRFR6dHZxTzFRR0dWakU1cFpSTkl3T1lDbHpTOTFjRUtRdk45bXc?oc=5",
+    "pubDate": "2020-05-19T07:00:00+00:00",
     "source": "University of Toronto"
   },
   {
